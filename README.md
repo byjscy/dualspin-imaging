@@ -73,3 +73,9 @@ python test/train_dual_pol.py --config config.local.json
 | [train_dual_pol_fresh.py](test/train_dual_pol_fresh.py) | 从零联合训练共享相位编码器和三层衍射系统。 |
 | [dual_sr.py](code/dual_sr.py)、[polar_sr_cuda.py](code/polar_sr_cuda.py) | 独立仿真实现，分别参见 [dual_sr 说明](code/dual_sr_README.md) 和 [CUDA 仿真说明](code/polar_sr_cuda_README.md)。 |
 | [Blender 建模说明](code/README.md) | 查看 `models/` 中的光路模型或重新渲染时使用 Blender。 |
+
+## 卸载（Windows）
+
+关闭程序，在解压的 `dualspin-imaging-main` 或克隆的 `dualspin-imaging` 文件夹中双击 [uninstall-dualspin-imaging.cmd](uninstall-dualspin-imaging.cmd)。先核对窗口里列出的完整路径，输入 `dualspin-imaging` 确认，直接回车即可取消。
+
+卸载程序按本版本清单核对文件名和 SHA-256。自己改过的文件、个人数据、其他软件和共享环境均保留。原始 ZIP、Git 历史和目录也会保留。遇到文件占用会提示并保留卸载程序，关闭软件后可重试。
